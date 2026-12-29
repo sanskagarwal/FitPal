@@ -10,6 +10,8 @@ change between minor releases.
 
 ## [Unreleased]
 
+## [0.8.4] - 2026-12-29
+
 ### Security
 
 - Patched npm audit findings
@@ -210,7 +212,8 @@ change between minor releases.
 - Express 5 + better-sqlite3 storage server with JWT cookie authentication.
 - Server-side AI service (Vercel AI SDK) for meal and nutrition assistance.
 
-[Unreleased]: https://github.com/sanskagarwal/FitPal/compare/v0.8.3...HEAD
+[Unreleased]: https://github.com/sanskagarwal/FitPal/compare/v0.8.4...HEAD
+[0.8.4]: https://github.com/sanskagarwal/FitPal/compare/v0.8.3...v0.8.4
 [0.8.3]: https://github.com/sanskagarwal/FitPal/compare/v0.8.2...v0.8.3
 [0.8.2]: https://github.com/sanskagarwal/FitPal/compare/v0.8.1...v0.8.2
 [0.8.1]: https://github.com/sanskagarwal/FitPal/compare/v0.8.0...v0.8.1
