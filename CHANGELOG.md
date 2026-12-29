@@ -10,6 +10,10 @@ change between minor releases.
 
 ## [Unreleased]
 
+### Security
+
+- Patched npm audit findings
+
 ## [0.8.3] - 2026-08-06
 
 ### Security
